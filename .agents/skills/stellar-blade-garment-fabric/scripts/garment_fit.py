@@ -491,8 +491,14 @@ def _describe_mesh(ob):
         peak = max(peak, len(weights))
         if rig:
             per_vertex.append(dict(weights))
+    morphs = {}
+    if me.shape_keys:
+        for key in me.shape_keys.key_blocks:
+            if key != me.shape_keys.reference_key:
+                morphs[key.name] = [tuple(ob.matrix_world.to_3x3() @ (value.co-base.co))
+                                    for value, base in zip(key.data, key.relative_key.data)]
     return {
-        "vertices": len(verts), "triangles": len(me.loop_triangles),
+        "morphs": morphs, "vertices": len(verts), "triangles": len(me.loop_triangles),
         "uv_layers": [u.name for u in me.uv_layers],
         "slots": [s.name for s in ob.material_slots],
         "armature": rig.name if rig else None,
@@ -526,6 +532,16 @@ def _check_roundtrip(expected, actual):
             raise ValueError(f"FBX round-trip changed {name} bounds or skinning weights")
         checks[name] = {k: got[k] for k in ("vertices", "triangles", "uv_layers", "slots", "armature",
                                              "unweighted_vertices", "max_influences", "max_weight_sum_error")}
+        if ref["morphs"].keys() != got["morphs"].keys():
+            raise ValueError(f"FBX round-trip changed {name} shape keys")
+        morph_deltas = {}
+        for key, values in ref["morphs"].items():
+            after = got["morphs"][key]
+            delta = 1000 * max((Vector(a)-Vector(b)).length for a,b in zip(values, after))
+            if delta > .05:
+                raise ValueError(f"FBX round-trip changed {name}.{key} by {delta:.3f} mm")
+            morph_deltas[key] = round(delta, 6)
+        checks[name]["morph_roundtrip_error_mm"] = morph_deltas
         checks[name]["max_bounds_delta_mm"] = round(bounds_delta, 6)
         weight_delta = 0.0
         for before, after in zip(ref["vertex_weights"], got["vertex_weights"]):
