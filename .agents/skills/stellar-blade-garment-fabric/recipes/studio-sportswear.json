@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "name": "Studio sportswear",
+  "profile": "blender",
+  "measurements_mm": {"height": 1700, "bust": 880, "waist": 680, "hip": 940, "inseam": 790, "foot_length": 245},
+  "assumptions": ["Front and back follow the supplied sportswear references.", "Warm ivory scoop front and crossed back straps, olive high-rise leggings, opaque socks worn over leggings.", "A closed toe and plain back waist are used where construction details are obscured."],
+  "sources": {"compact-jersey": "polyhaven.cotton_jersey", "smooth-stretch": "polyhaven.bi_stretch"},
+  "garments": [
+    {
+      "name": "SportTop", "template": "sport_top",
+      "regions": [
+        {"role": "underband", "fabric": "elastic-binding", "color": "#d8c9b6", "grain_deg": 90,
+         "fabric_overrides": {"relief_mm": 0.12, "roughness": 0.78}, "sheen_weight": 0.09,
+         "stitch": {"pitch_mm": 3.2, "width_mm": 0.85, "offset_mm": 1.8}, "select": {"attribute": "surface", "values": [0]}},
+        {"role": "body", "fabric": "compact-jersey", "color": "#eddfcb", "sheen_weight": 0.18, "sheen_roughness": 0.68,
+         "select": {"attribute": "surface", "values": [1]}},
+        {"role": "binding", "fabric": "elastic-binding", "color": "#e2d4c0", "stitch": true, "select": {"attribute": "surface", "values": [2]}},
+        {"role": "straps", "fabric": "elastic-binding", "color": "#e8d9c4", "select": {"attribute": "surface", "values": [3]}}
+      ]
+    },
+    {
+      "name": "Leggings", "template": "leggings",
+      "regions": [
+        {"role": "body", "fabric": "smooth-stretch", "color": "#5d614d", "sheen_weight": 0.07, "sheen_roughness": 0.56,
+         "fabric_overrides": {"roughness": 0.55}, "select": {"attribute": "surface", "values": [0]}},
+        {"role": "waistband", "fabric": "elastic-binding", "color": "#505440", "grain_deg": 90, "sheen_weight": 0.10,
+         "stitch": {"pitch_mm": 3.6, "width_mm": 1.05, "offset_mm": 2.0}, "select": {"attribute": "surface", "values": [1]}}
+      ]
+    },
+    {
+      "name": "KneeSocks", "template": "knee_socks",
+      "regions": [
+        {"role": "body", "fabric": "fine-sock-knit", "color": "#191a20", "sheen_weight": 0.06, "sheen_roughness": 0.72,
+         "select": {"attribute": "surface", "values": [0]}},
+        {"role": "cuff", "fabric": "rib-2x2", "color": "#484650", "sheen_weight": 0.10, "sheen_roughness": 0.70,
+         "fabric_overrides": {"stitch_mm": [1.16, 0.74], "relief_mm": 0.62, "roughness": 0.78},
+         "stitch": true, "select": {"attribute": "surface", "values": [1]}},
+        {"role": "toe", "fabric": "fine-sock-knit", "color": "#24242a", "template_only": true},
+        {"role": "heel", "fabric": "fine-sock-knit", "color": "#252428", "template_only": true}
+      ]
+    }
+  ]
+}

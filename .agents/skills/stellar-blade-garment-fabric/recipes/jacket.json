@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "name": "Graphite lapel jacket",
+  "profile": "blender",
+  "measurements_mm": {"height": 1700, "bust": 880, "waist": 680, "hip": 940, "inseam": 790, "foot_length": 245},
+  "garments": [
+    {
+      "template": "jacket",
+      "name": "Lined twill jacket",
+      "ease_mm": 155,
+      "length_mm": 675,
+      "sleeve_length_mm": 577,
+      "regions": [
+        {"role": "body", "fabric": "coat-twill", "color": "#444952"},
+        {"role": "sleeves", "fabric": "coat-twill", "color": "#444952"},
+        {"role": "collar", "fabric": "coat-twill", "color": "#505661"},
+        {"role": "cuffs", "fabric": "coat-twill", "color": "#454A54"},
+        {"role": "placket", "fabric": "coat-twill", "color": "#343A46"},
+        {"role": "lapels", "fabric": "coat-twill", "color": "#505661"},
+        {"role": "lining", "fabric": "cotton-poplin", "color": "#574B56"}
+      ]
+    }
+  ],
+  "assumptions": ["开襟长袖外套带翻领和衣身内衬。前缘、领片和下摆厚度按精纺短外套处理；办公室版型以通用 A 姿势为初始形态。"]
+}

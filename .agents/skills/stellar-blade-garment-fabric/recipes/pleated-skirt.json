@@ -1,0 +1,13 @@
+{
+  "version": 1, "name": "Pleated skirt", "profile": "blender",
+  "measurements_mm": {"height": 1700, "waist": 680, "hip": 940},
+  "assumptions": ["Short flared hem with repeated pleats and a fixed waistband."],
+  "garments": [{
+    "name": "PleatedSkirt", "template": "pleated_skirt",
+    "regions": [
+      {"role": "body", "fabric": "pleat-twill", "color": "#393741", "select": {"role": "body"}},
+      {"role": "waistband", "fabric": "coat-twill", "color": "#33323b", "stitch": true, "select": {"role": "waistband"}},
+      {"role": "hem", "fabric": "pleat-twill", "color": "#918d88", "stitch": true, "select": {"role": "hem"}}
+    ]
+  }]
+}

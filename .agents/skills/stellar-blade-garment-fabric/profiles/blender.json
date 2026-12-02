@@ -1,0 +1,19 @@
+{
+  "id": "blender",
+  "label": "Blender 通用服装",
+  "unit": "m",
+  "axis_forward": "-Y",
+  "axis_up": "Z",
+  "normal": "DirectX on disk; invert green once in Blender",
+  "channels": {"BC": "sRGB", "N_DX": "Non-Color", "ORM": ["AO", "roughness", "metallic"]},
+  "fit": {
+    "rotation_z_deg": 0,
+    "scale": 1,
+    "offset_mm": [0, 0, 0],
+    "mode": "clearance",
+    "clearance_mm": 2.5,
+    "max_shift_mm": 38,
+    "max_reference_distance_mm": 350,
+    "max_influences": 4
+  }
+}

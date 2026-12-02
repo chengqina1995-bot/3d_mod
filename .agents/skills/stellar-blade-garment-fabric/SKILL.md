@@ -1,52 +1,50 @@
 ---
 name: stellar-blade-garment-fabric
-description: 为《剑星》伊芙的 CNS 服装制作有织纹和布料光泽的短裙、百褶裙、衬衫与外套，生成 UE4 面料贴图，处理格纹对花、裙边、褶皱及裙摆动态。适用于参考实物或织物实验室设计新面料，以及排查衣服发亮、花纹拉伸或下摆僵硬。
+description: 从参考图、量体和可编辑模板生成运动上衣、瑜伽裤、长袜、百褶裙、衬衫与外套；给已有 Blender 衣服换料、定位塑料感、烘焙写实织物贴图与分区，处理 UV、缝边、光泽、蒙皮和裙摆。支持通用 Blender 与《剑星》UE4.26，兼容旧面料命令和 CNS 案例。
 ---
 
-# 剑星服装面料与裙摆
+# 写实服装生成与面料
 
-## 从四款布样开始
+按用户已有的材料选择入口。已经合身的衣服优先换料。仅需要面料时直接跑 Python。用户给照片时，先看正背轮廓、接缝、遮挡和布面高光，填入一份示例配方的副本，再运行成衣生成器。所有命令均从本技能目录执行。
 
-四款预设都是本地原创。布身的一次 UV 重复约为 10 × 10 厘米。下表的粗糙度是生成器的起始值，织线本身还带有小幅变化。选款前可先看[同一机位的全裙与织纹近景](references/fabrics.jpg)。
+| 需求 | 入口与产物 |
+| --- | --- |
+| 做整套衣服，只有参考图或量体 | `make_garment.py --mode from-template` 生成可编辑 Blender 网格、裁片 UV、分区材质、PNG 和清单；可选参考图记录、灯光预览、角色绑定、FBX |
+| 已有 .blend，改善色块、布纹或高光 | `make_garment.py --mode refabric --input …` 按已有 UV0 和裁片区域换料，制作前后对比网格、骨权、UV、材质槽数量及面分配 |
+| 只做一块布 | `fabric_library.py` 可调八款组织；`make_fabric.py` 保留原四款斜纹和双线裙边 |
+| 薄透丝袜或破损连裤袜 | 服装技能处理厚实针织袜、袜口和袜形。换纱色、破洞、透肤覆盖请调用同级 `$stellar-blade-hosiery`，按目标身体核对 UV |
 
-| 布样 | 生成器选项 | 粗糙度 | 应保留的细节 |
-| --- | --- | --- | --- |
-| 黑色双线 | `ink-double` | 0.83 | 炭黑斜纹布身。下摆两条暖灰白织线分别宽约 2 和 3 毫米，沿折面连续。 |
-| 灰蓝格纹 | `slate-check` | 0.80 | 低对比的蓝灰宽格配浅色细线。腰头可以单独裁片对花，前中与相邻褶面保持格距。 |
-| 酒红黑格纹 | `wine-check` | 0.78 | 深酒红与炭黑粗格叠细线。保留红纱和深色纱交织处的中间色。 |
-| 米白素纹 | `soft-white` | 0.73 | 暖白底色留出曝光余量。经纬纱靠近看得见，折线在侧光下仍有层次。 |
+## 从参考图做成衣
 
-安装了 NumPy 和 Pillow 的 Python 可以直接生成独立 PNG。进入本技能目录后运行以下命令，将 `--out` 指向本次服装的工作目录。可单选表中任意一款，支持 512、1024、2048 三种分辨率。重新生成会更新该输出目录中同款、同分辨率的贴图。
+1. 标出款式与结构。运动上衣看前领、后背绑带的交叉顺序与下围。裤装看腰线、裆弧和裤长。外套看领片、袖山、活动余量和前片叠合。把能从照片看出的特点、需要推定的背面做法分别记进 `assumptions`。
+2. 复制一个接近的配方，填写毫米量体、部件色与织法。用 `--reference` 附上照片，可重复传入。生成器记录文件名和校验值；图像解读和设计取舍由阅读照片的 Codex 完成。超出模板的款式需要先改裁片。照片不会自动变成身材测量值。
+3. 先在人台尺度下出初稿，再按需要传入目标身体。各部件保持可编辑。贴身柔软物优先靠几何和蒙皮跟随，百褶和宽下摆的动态沿用已有绑定与碰撞指南。选用当前目标的父材质与实际槽位。
+4. 回读产物，检查全身、局部、侧光以及实际层间关系。需要 Windows 包时，将适配后的 FBX、贴图与清单交给对应 UE 工程烹饪。
 
-```powershell
-python scripts/make_fabric.py --style all --size 1024 --out "D:/work/fabric"
+```sh
+python scripts/make_garment.py --recipe recipes/studio-sportswear.json --mode from-template --out build/sport --preview --diagnostics
+python scripts/make_garment.py --recipe recipes/studio-sportswear.json --mode refabric --input StudioSet.blend --out build/sport-look --preview --diagnostics
+python scripts/make_garment.py --recipe recipes/shirt.json --mode from-template --out build/shirt --export-fbx
 ```
 
-每款输出 `BC`、`N_DX`、`ORM`。黑色另有一套 `Hem` 裙边贴图，可与布身组合。调整纱色时修改 `scripts/make_fabric.py` 的 `STYLES` 中的 sRGB 染色值。调布料的干湿观感用 `roughness`，调细近景纱线起伏用 `relief_mm`。先对照同一机位与曝光，再决定是否加深底色。参考来源仅用于观察款式、折面和运动。[织物实验室](https://play.liyue.io/filament/)
+配方有[运动三件套](recipes/studio-sportswear.json)、[百褶裙](recipes/pleated-skirt.json)、[衬衫](recipes/shirt.json)和[外套](recipes/jacket.json)。已有成衣可以用自己的对象名、材质槽、面属性和区域映射。打开或绑定用户提供的游戏源资产时，把它们留在该项目的工作目录。流程依赖与配方字段见[制作与换料](references/制作与换料.md)。
 
-## 把纹理裁在衣服上
+## 如何做出可以辨认的布料
 
-1. 在目标身形和裙长上定好裁片、腰头、臀围余量和折面。百褶的褶峰、褶谷和翻边做进网格，贴身包臀裙沿臀围保留平顺轮廓。用正面和掠射光各看一次剪影。
-2. 在布片摊平状态指定经向和实际格距。裙身经线顺裁片垂下，衬衫前片经线沿前中，袖片沿袖长。把网格折回去，检查前中、侧缝和下摆的格线。白布用临时格纹做同样的拉伸检查。领片、门襟、袖口、腰头可分别排料。
-3. 黑色双线使用 100 × 25 毫米的裙边条，U 沿周长重复，样本的 `HemUV` 在下摆取 V=0，向上到 25 毫米取 V=1。把它转换为目标衣服 UV 时对照下摆量距离。只有一个裙料槽的服装，将双线合成或烘焙进该槽的最终裙片 UV，并让布身、法线和粗糙度保持同一比例。若沿用多个渲染区段，让裙边取得与相邻裙身一致的变形，再检查接缝。
-4. 用切线空间法线表现纱线起伏，把足以改变轮廓的褶皱做进网格。在近距转动灯光观察布纹，在普通游戏镜头下看色块和褶面。若远景细线闪烁，先检查 mipmap、实际格距和法线强度。
+先解决正常游戏镜头中可见的特征，再做近景纤维。改变剪影的衣边、领片、褶峰和叠层由几何承担。把缝线、衣片起伏和接触暗部放在正确的裁片位置；把微细法线、纱线粗细和粗糙度按毫米平铺。针织主体、下围、肩带、裤腰和袜口分别控制。避免把单方向太阳高光画死在底色里。
 
-## 接入 UE4.26 / CNS
+遇到参考图里有灰袜口、成品却看不出分色的情况，先开 `--diagnostics`，临时用输出的分区色检查目标材质槽，再看 UV 格、UV0、LOD 和材质实例实际读取的贴图。若分区正确而细纹在远景消失，查物理纹距、mipmap、裁片方向和法线幅度。用 `--preview` 在同一正面机位比较柔光与掠射光，同时检查背面、侧面和逐件特写。换料还会用相同相机和灯光拍下原材质。
 
-| 生成图 | UE4 导入与连接 |
-| --- | --- |
-| `*_BC` | sRGB 开，连 Base Color。保留染色，阴影交给灯光与几何。 |
-| `*_N_DX` | Normalmap 压缩、sRGB 关，连切线空间 Normal。文件按 DirectX 方向生成。Blender 预览转换一次绿通道，随附样本已接好。 |
-| `*_ORM` | Masks 压缩、sRGB 关。R 为环境遮蔽，G 为粗糙度，B 为金属度。原始可平铺布片 R=1，B=0。服装另有专属 AO 时可在最终衣片布局合成。 |
+```sh
+python scripts/fabric_library.py --fabric rib-2x2 --color "#595660" --size 1024 --out build/rib
+python scripts/fabric_library.py --fabric compact-jersey --source polyhaven.cotton_jersey --cache build/cache --download --out build/jersey
+python scripts/make_fabric.py --style all --size 1024 --out build/classic
+```
 
-先读目标 Skeletal Mesh 的材质槽、父材质与实例实际覆盖的参数。原版父材质可能另有绒毛、天气或分层分支。先沿用目标服装已验证的遮罩，再针对所需外观逐项打开。只给对应衣片分配面料，连裤袜的纱色和透肤度交给本机的 `stellar-blade-hosiery`。
+[面料配置](config/fabrics.json)记录颜色、平铺尺寸、针距和法线起伏。[来源配置](config/sources.json)区分可下载资产、纸样、视觉参考与引擎文档，给出实际用法和后备来源。两款 Poly Haven 布料支持按需下载和缓存校验，程序面料可离线运行。静态布样与微软的柔光对照可用于没有 WebGL 的云机。对应网站和如何选用见[制作与换料](references/制作与换料.md)。
 
-移用到短裙以外的衣片时，先确认布种。做细棉衬衫可从米白布样起步，缩小织距、减低纱线起伏，袖肘弯曲与纽扣附近的张力褶做在衣片上。领片、门襟与袖口有衬，应比袖身更挺。做精纺斜纹外套可从深色布样起步，保留克制的斜向纱纹，将厚度主要给翻领、衣摆和袖口。裤装则在膝弯、裆线检查织向，并用屈膝姿势复核。
+## 原有裙料与《剑星》工作流
 
-**本机 6759 案例。** 两个身形网格 `SK_JulietSlim` 和 `SK_JulietSlim_B` 的 `Skirt` 都在索引 4，指向 `/Game/AtelierJulietSlim/MI_MatteCrepe`。它使用父实例 `/Game/Art/Character/PC/CH_P_EVE_62/Materials/MI_CH_P_EVE_62_01`。参数 `Basecolor`、`Baked NormalMap`、`ORM` 分别接 `T_Crepe`、`T_Crepe_N`、`T_SkirtORM`。现有布裙的常量粗糙度约 0.925，比上面四款更哑。独立衍生套装应复制到自己的资源路径，维持既有槽号和变体选择逻辑。给 6759 的现款换料时先保留它的贴身裙版型。
+旧命令继续生成四款共 15 张 PNG，包括黑色双线下摆。百褶裙示例含 Blender 4.5 内嵌贴图和 108 帧演示。[经典面料、原输出规格、6759 示例与接入步骤](references/经典面料与裙摆.md) · [可编辑百褶裙](assets/pleated-skirt.blend) · [四款布样](references/fabrics.jpg) · [腰头固定、碰撞和 UE4.26 裙摆动态](references/cloth-motion.md) · [动态预览](references/skirt-motion.webp)
 
-## 预览与摆动
-
-在 Blender 4.5 打开[百褶裙布样](assets/pleated-skirt.blend)，切到材质预览或渲染模式查看贴图，从第 1 帧连续播放 108 帧查看腰头带动裙摆。材质和贴图已打包在文件内。选中 `Pleated skirt` 后，其两个材质槽分别对应布身与下摆。黑色组合选 `Ink woven` 和 `Ink_Hem woven`。其余款在两个槽中选择同一款 `Slate woven`、`Wine woven` 或 `White woven`。也可直接看[酒红格纹的转身与回稳](references/skirt-motion.webp)。
-
-要把动态放到伊芙身上，按[裙摆绑定、碰撞与检查步骤](references/cloth-motion.md)处理。该布样有自己的演示骨架，适合作为版型和运动参照。制作 CNS 服装时要适配实际 EVE 骨架和服装区段。本布样的贴图已在本机 UE 4.26.2 完成 Windows 烘焙，随附动态取自 Blender 布料解算。对应游戏动作需在目标套装单独验证。
+通用输出以米为 Blender 单位，生成模板朝 -Y。`N_DX` 按 DirectX 输出，Blender 材质转换一次绿色通道。`BC` 按 sRGB，`ORM` 为线性的环境遮蔽、粗糙度、金属度。纤维柔光有独立的分区参数。UE 中逐槽核对原衣父材质实际支持的输入，6759 与 EVE 初始服分别读取自己的区段。[目标骨架、姿态采样与 UE4.26 交接](references/游戏交接.md)

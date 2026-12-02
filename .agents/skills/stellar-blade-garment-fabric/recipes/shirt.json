@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "Ivory cotton shirt",
+  "profile": "blender",
+  "measurements_mm": {"height": 1700, "bust": 880, "waist": 680, "hip": 940, "inseam": 790, "foot_length": 245},
+  "garments": [
+    {
+      "template": "shirt",
+      "name": "Poplin shirt",
+      "ease_mm": 85,
+      "length_mm": 597,
+      "sleeve_length_mm": 575,
+      "regions": [
+        {"role": "body", "fabric": "cotton-poplin", "color": "#DDD8CC"},
+        {"role": "sleeves", "fabric": "cotton-poplin", "color": "#DDD8CC"},
+        {"role": "collar", "fabric": "cotton-poplin", "color": "#E4E0D5"},
+        {"role": "cuffs", "fabric": "cotton-poplin", "color": "#DFDACE"},
+        {"role": "placket", "fabric": "cotton-poplin", "color": "#DFDACE"}
+      ]
+    }
+  ],
+  "assumptions": ["长袖直身衬衫采用摆在裤外的衣长、折领、隐藏式前门襟及窄袖口。示例使用通用 A 姿势量体。"]
+}

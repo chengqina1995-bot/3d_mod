@@ -1,4 +1,4 @@
 interface:
-  display_name: "剑星 · 服装面料与裙摆"
-  short_description: "为剑星服装制作素色与格纹织物贴图，并调校贴身裙和百褶裙的摆动"
-  default_prompt: "用 $stellar-blade-garment-fabric 制作服装面料，并按目标裙型调好织纹、光泽和裙摆动态。"
+  display_name: "写实服装生成与面料"
+  short_description: "从量体和参考生成可编辑成衣，给已有网格换料，支持 Blender 与剑星 UE4.26"
+  default_prompt: "用 $stellar-blade-garment-fabric 按我的参考生成服装，或沿用现有版型改善面料、缝边和光泽。"

@@ -1,0 +1,197 @@
+{
+  "id": "stellar-blade-ue426",
+  "label": "Stellar Blade / UE 4.26，初始 Planet Diving Suit (7th)",
+  "target": "CH_P_EVE_09",
+  "unit": "m",
+  "axis_forward": "-Y",
+  "axis_up": "Z",
+  "normal": "DirectX",
+  "channels": {
+    "BC": "sRGB",
+    "N_DX": "Normalmap, linear",
+    "ORM": [
+      "AO",
+      "roughness",
+      "metallic"
+    ]
+  },
+  "fit": {
+    "body_object": "CH_P_EVE_09_LOD0",
+    "armature_object": "CH_P_EVE_09_Rig",
+    "donor_materials": [
+      "CH_P_EVE_09_01",
+      "CH_P_EVE_09_03",
+      "CH_P_EVE_09_02",
+      "CH_P_EVE_09_Skin"
+    ],
+    "rotation_z_deg": 90,
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1,
+    "mode": "clearance",
+    "clearance_mm": 3,
+    "max_shift_mm": 45,
+    "max_reference_distance_mm": 350,
+    "max_influences": 4,
+    "pose_checks": {
+      "samples_per_mesh": 300,
+      "bone_poses": {
+        "arm_raise_L": [
+          {
+            "bone": "Bip001-L-UpperArm",
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "degrees": 28
+          }
+        ],
+        "knee_flex_L": [
+          {
+            "bone": "Bip001-L-Thigh",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "degrees": -30
+          },
+          {
+            "bone": "Bip001-L-Calf",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "degrees": 60
+          }
+        ],
+        "torso_twist": [
+          {
+            "bone": "Bip001-Spine1",
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "degrees": 15
+          }
+        ]
+      },
+      "actions": {
+        "P_Eve_Peaceful_Idle02": [
+          1
+        ],
+        "Proto_Walk": [
+          10
+        ],
+        "Eve_Sit_ArmFolding_Loop": [
+          1
+        ]
+      }
+    },
+    "exclude_bone_patterns": [
+      "Ab_09Gear*",
+      "Ab_Cape*",
+      "Ab_NeckAcc*",
+      "Ab_Acc_*"
+    ],
+    "weight_blend_radius_mm": 18,
+    "templates": {
+      "sport_top": {
+        "exclude_bone_patterns": [
+          "Ab_09Gear*",
+          "Ab_Cape*",
+          "Ab_NeckAcc*",
+          "Ab_Acc_*"
+        ],
+        "weight_blend_radius_mm": 12,
+        "mode": "conform"
+      },
+      "leggings": {
+        "exclude_bone_patterns": [
+          "Ab_09Gear*",
+          "Ab_Cape*",
+          "Ab_NeckAcc*",
+          "Ab_Acc_*",
+          "*-Hand",
+          "*-Finger*",
+          "*-Forearm*",
+          "*-Elbow",
+          "*-Brochi*",
+          "*-Clavicle",
+          "*-Shoulder*",
+          "*-UpperArm*",
+          "*-Becep",
+          "*-Pectro*",
+          "*-Breast",
+          "*-Deltoid",
+          "*-Tricep",
+          "*-AX*"
+        ],
+        "weight_blend_radius_mm": 24,
+        "leg_landmarks": {
+          "left": [
+            "Bip001-L-Foot",
+            "Bip001-L-Toe0",
+            "Bip001-L-Calf"
+          ],
+          "right": [
+            "Bip001-R-Foot",
+            "Bip001-R-Toe0",
+            "Bip001-R-Calf"
+          ]
+        },
+        "leg_side_tokens": {
+          "left": "-L-",
+          "right": "-R-"
+        }
+      },
+      "knee_socks": {
+        "exclude_bone_patterns": [
+          "Ab_09Gear*",
+          "Ab_Cape*",
+          "Ab_NeckAcc*",
+          "Ab_Acc_*",
+          "*-Hand",
+          "*-Finger*",
+          "*-Forearm*",
+          "*-Elbow",
+          "*-Brochi*",
+          "*-Clavicle",
+          "*-Shoulder*",
+          "*-UpperArm*",
+          "*-Becep",
+          "*-Pectro*",
+          "*-Breast",
+          "*-Deltoid",
+          "*-Tricep",
+          "*-AX*"
+        ],
+        "weight_blend_radius_mm": 18,
+        "clearance_mm": 7.5,
+        "leg_landmarks": {
+          "left": [
+            "Bip001-L-Foot",
+            "Bip001-L-Toe0",
+            "Bip001-L-Calf"
+          ],
+          "right": [
+            "Bip001-R-Foot",
+            "Bip001-R-Toe0",
+            "Bip001-R-Calf"
+          ]
+        },
+        "leg_side_tokens": {
+          "left": "-L-",
+          "right": "-R-"
+        },
+        "mode": "conform"
+      }
+    }
+  }
+}

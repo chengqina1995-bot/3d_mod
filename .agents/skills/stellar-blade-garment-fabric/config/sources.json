@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "polyhaven.cotton_jersey": {
+      "name": "Cotton Jersey", "authors": ["colormass", "Rico Cilliers"], "usage": "download_material",
+      "asset_page": "https://polyhaven.com/a/cotton_jersey", "license": "CC0-1.0", "license_url": "https://polyhaven.com/license",
+      "redistribute_asset": true, "provider": "polyhaven", "asset_id": "cotton_jersey",
+      "files_api": "https://api.polyhaven.com/files/cotton_jersey", "info_api": "https://api.polyhaven.com/info/cotton_jersey",
+      "channels": {"N_DX": "nor_dx", "Rough": "Rough"}, "checked": "2026-12-02",
+      "how": "细看棉针织的微起伏，下载 DirectX 法线和线性粗糙度，可保留自己的染色。", "fallback": "compact-jersey"
+    },
+    "polyhaven.bi_stretch": {
+      "name": "Bi Stretch", "authors": ["colormass", "Rico Cilliers"], "usage": "download_material",
+      "asset_page": "https://polyhaven.com/a/bi_stretch", "license": "CC0-1.0", "license_url": "https://polyhaven.com/license",
+      "redistribute_asset": true, "provider": "polyhaven", "asset_id": "bi_stretch",
+      "files_api": "https://api.polyhaven.com/files/bi_stretch", "info_api": "https://api.polyhaven.com/info/bi_stretch",
+      "channels": {"N_DX": "nor_dx", "Rough": "Rough"}, "checked": "2026-12-02",
+      "how": "双向弹力聚酯梭织样布。提取柔和表面反光与尺度，瑜伽裤也可选择程序生成的细密双面针织。", "fallback": "smooth-stretch"
+    },
+    "khronos.sheen_cloth": {
+      "name": "Sheen Cloth", "authors": ["Microsoft", "Khronos Group"], "usage": "lighting_reference",
+      "asset_page": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SheenCloth",
+      "license": "CC0-1.0 (Sheen Cloth asset)", "license_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/SheenCloth/README.md#license-information",
+      "redistribute_asset": true, "checked": "2026-12-02",
+      "how": "看底色、法线、ORM 与独立 sheen。固定机位比较掠射光，在支持该输入的父材质中单独调节。",
+      "fallback": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CompareSheen/screenshot/screenshot_Large.jpg"
+    },
+    "cmu.knitdb_rib": {
+      "name": "KnitDB 2×2 Rib", "authors": ["Carnegie Mellon Textiles Lab"], "usage": "visual_reference",
+      "asset_page": "https://github.com/textiles-lab/knitdb#photos", "license": "Photo redistribution unconfirmed", "redistribute_asset": false,
+      "how": "用 4_3_012Ribk2p2 样布比较放松与拉伸后的针柱间距、沟底和方向。用自制几何或法线重现针法。",
+      "checked": "2026-12-02", "fallback": "https://drive.google.com/file/d/1--X4HhLehIBaOVZKb73DPID9nRFjwql-/view"
+    },
+    "filament.fabric_lab": {
+      "name": "Filament 织物实验室", "authors": ["liyue_ai"], "usage": "visual_reference",
+      "asset_page": "https://play.liyue.io/filament/", "license": "Asset redistribution unconfirmed", "redistribute_asset": false,
+      "how": "有 WebGL 时观察裙摆转身与裙腰滞后、丝袜透肤与侧光。仅记录视觉特征。", "checked": "2026-12-02",
+      "fallback": "references/skirt-motion.webp"
+    },
+    "garmentcode.patterns": {
+      "name": "GarmentCode", "authors": ["Maria Korosteleva and contributors"], "usage": "pattern_reference",
+      "asset_page": "https://github.com/maria-korosteleva/GarmentCode/tree/main/assets/garment_programs",
+      "license": "Inspect code license and individual assets separately", "license_url": "https://github.com/maria-korosteleva/GarmentCode",
+      "redistribute_asset": false, "how": "参考量体字段、裁片边界与缝合关系。", "fallback": "Local parametric garment templates"
+    },
+    "freesewing.patterns": {
+      "name": "FreeSewing Lily and Aaron", "authors": ["FreeSewing contributors"], "usage": "pattern_reference",
+      "asset_page": "https://freesewing.eu/designs/lily/", "related_page": "https://freesewing.eu/designs/aaron/",
+      "license": "Inspect pattern and software terms separately", "license_url": "https://freesewing.eu/docs/about/faq/commercial-use/",
+      "redistribute_asset": false, "how": "Lily 对照前后裆弧，Aaron 对照肩部与袖窿；按目标身形和运动服参考重画。", "fallback": "Local parametric garment templates"
+    },
+    "ambientcg.fabric046": {
+      "name": "Fabric 046", "authors": ["ambientCG"], "usage": "material_reference",
+      "asset_page": "https://ambientcg.com/a/Fabric046", "license": "CC0-1.0", "license_url": "https://ambientcg.com/license",
+      "redistribute_asset": true, "how": "扩充外套面料时核对聚酯织纹尺度、实际贴图和许可。", "fallback": "coat-twill"
+    },
+    "stellarblade.textures": {
+      "name": "Stellar Blade Modding Guide", "authors": ["Stellar Blade Modding Team"], "usage": "engine_documentation",
+      "asset_page": "https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures",
+      "related_page": "https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials",
+      "license": "Documentation reference", "redistribute_asset": false, "how": "按目标 MI 核对实际底色、法线及掩码参数。", "fallback": "SKILL.md"
+    },
+    "epic.cloth": {
+      "name": "UE Clothing Tool", "authors": ["Epic Games"], "usage": "engine_documentation",
+      "asset_page": "https://dev.epicgames.com/documentation/en-us/unreal-engine/clothing-tool?application_version=4.27",
+      "license": "Documentation reference", "redistribute_asset": false,
+      "how": "对照 UE4.26 工程设置衣物区段、固定点、最大活动距离和碰撞体。文档页面标记为 4.27。", "fallback": "references/cloth-motion.md"
+    }
+  }
+}

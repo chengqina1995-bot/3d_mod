@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "color_space": "sRGB",
+  "fabrics": {
+    "compact-jersey": {
+      "label": "细密针织衣身", "structure": "jersey", "dye": "#E4DBCA",
+      "tile_mm": [48, 48], "stitch_mm": [0.72, 0.53], "relief_mm": 0.048,
+      "roughness": 0.72, "roughness_variation": 0.042, "sheen_weight": 0.20, "sheen_roughness": 0.62, "source_ids": ["polyhaven.cotton_jersey"]
+    },
+    "smooth-stretch": {
+      "label": "平滑弹力裤料", "structure": "interlock", "dye": "#68684E",
+      "tile_mm": [42, 42], "stitch_mm": [0.44, 0.37], "relief_mm": 0.015,
+      "roughness": 0.58, "roughness_variation": 0.026, "sheen_weight": 0.32, "sheen_roughness": 0.38, "source_ids": ["polyhaven.bi_stretch"]
+    },
+    "rib-2x2": {
+      "label": "两正两反袜口", "structure": "rib-2x2", "dye": "#585762",
+      "tile_mm": [48, 48], "stitch_mm": [0.98, 0.74], "relief_mm": 0.27,
+      "roughness": 0.82, "roughness_variation": 0.062, "sheen_weight": 0.26, "sheen_roughness": 0.78, "source_ids": ["cmu.knitdb_rib"]
+    },
+    "elastic-binding": {
+      "label": "横纹弹力包边", "structure": "elastic", "dye": "#DBD4C7",
+      "tile_mm": [40, 40], "stitch_mm": [0.54, 0.80], "relief_mm": 0.075,
+      "roughness": 0.76, "roughness_variation": 0.048, "sheen_weight": 0.11, "sheen_roughness": 0.55, "source_ids": []
+    },
+    "fine-sock-knit": {
+      "label": "细针织袜身", "structure": "jersey", "dye": "#27262B",
+      "tile_mm": [40, 40], "stitch_mm": [0.69, 0.59], "relief_mm": 0.054,
+      "roughness": 0.81, "roughness_variation": 0.043, "sheen_weight": 0.18, "sheen_roughness": 0.67, "source_ids": ["cmu.knitdb_rib"]
+    },
+    "cotton-poplin": {
+      "label": "衬衫棉府绸", "structure": "plain-weave", "dye": "#DDDACC",
+      "tile_mm": [48, 48], "stitch_mm": [0.40, 0.62], "relief_mm": 0.031,
+      "roughness": 0.74, "roughness_variation": 0.035, "sheen_weight": 0.14, "sheen_roughness": 0.62, "source_ids": []
+    },
+    "coat-twill": {
+      "label": "外套斜纹", "structure": "twill", "dye": "#3C444C",
+      "tile_mm": [60, 60], "stitch_mm": [0.80, 0.72], "relief_mm": 0.11,
+      "roughness": 0.79, "roughness_variation": 0.051, "sheen_weight": 0.29, "sheen_roughness": 0.70, "source_ids": ["ambientcg.fabric046"]
+    },
+    "pleat-twill": {
+      "label": "百褶裙斜纹", "structure": "twill", "dye": "#4A3442",
+      "tile_mm": [52, 52], "stitch_mm": [0.56, 0.52], "relief_mm": 0.051,
+      "roughness": 0.76, "roughness_variation": 0.041, "sheen_weight": 0.20, "sheen_roughness": 0.65, "source_ids": ["filament.fabric_lab"]
+    }
+  }
+}
