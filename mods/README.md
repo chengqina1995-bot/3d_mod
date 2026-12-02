@@ -2,6 +2,7 @@
 
 | 游戏 | 服装与版本 | 包类型 | 下载 |
 | --- | --- | --- | --- |
+| 《剑星》PC | 海军领缎面四件套 v1 | EVE 初始套装 Blender 源工程，已通过云端跑跳检查 | [下载 ZIP](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/v1/SailorSatin-EVE09-Source.zip) · [服装细节与动作回放](stellar-blade/sailor-satin/v1/) |
 | 《剑星》PC | 运动三件套 · 2K 换料 v1 | Blender 可编辑源工程，待 UE4.26 烹饪 | [下载 ZIP](https://github.com/chengqina1995-bot/3d_mod/raw/refs/heads/main/mods/stellar-blade/studio-set/2k-v1/StudioSet-2K-Source.zip) · [版本说明与材质对照](stellar-blade/studio-set/2k-v1/) |
 
-在本机浏览器登录有仓库访问权限的 GitHub 账号，即可下载单个版本。
+点击对应版本的 ZIP 可在本机直接下载。每个版本页都列有包类型和使用说明。
