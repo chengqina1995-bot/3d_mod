@@ -1,0 +1,239 @@
+{
+  "default": "ivory-wave",
+  "units": "mm",
+  "palette_order": [
+    "ground",
+    "motif_thread",
+    "accent",
+    "binding",
+    "lining"
+  ],
+  "palettes": {
+    "ink": [
+      "#26232b",
+      "#4c404d",
+      "#3f333e",
+      "#17161c",
+      "#2b202b"
+    ],
+    "ivory": [
+      "#cfc6b5",
+      "#f1e8d6",
+      "#dfd4bf",
+      "#dbd0bd",
+      "#eadfc9"
+    ],
+    "blush": [
+      "#c7a99c",
+      "#e3c5b4",
+      "#d6aaa9",
+      "#c3a394",
+      "#d2a79a"
+    ],
+    "sage": [
+      "#818d76",
+      "#4e6952",
+      "#c9848b",
+      "#222326",
+      "#87927a"
+    ],
+    "plum": [
+      "#563853",
+      "#775773",
+      "#92607e",
+      "#382039",
+      "#4b2e49"
+    ],
+    "fleck": [
+      "#8a8684",
+      "#99938e",
+      "#423e42",
+      "#3b3741",
+      "#827d79"
+    ],
+    "cream-blue": [
+      "#ddd2b8",
+      "#e4d7c3",
+      "#66899b",
+      "#d4c7b1",
+      "#d9ccb5"
+    ],
+    "leopard": [
+      "#8d7067",
+      "#413036",
+      "#ab8778",
+      "#221d25",
+      "#775e58"
+    ],
+    "ink-rose": [
+      "#26232b",
+      "#44363f",
+      "#c96e8e",
+      "#281f28",
+      "#302331"
+    ]
+  },
+  "presets": {
+    "rose-vine": {
+      "front": "vine",
+      "back": "lace",
+      "sides": "open-sides",
+      "motif": "vine",
+      "palette": "sage",
+      "bra": "triangle",
+      "bows": "side"
+    },
+    "scallop-satin": {
+      "front": "satin-wings",
+      "back": "full",
+      "sides": "continuous",
+      "motif": "fans",
+      "palette": "ink",
+      "bra": "balconette",
+      "bows": "front"
+    },
+    "noir-galloon": {
+      "front": "galloon",
+      "back": "full",
+      "sides": "continuous",
+      "motif": "bloom",
+      "palette": "ink",
+      "bra": "balconette",
+      "bows": "front"
+    },
+    "allover-petal": {
+      "front": "all-lace",
+      "back": "lace",
+      "sides": "continuous",
+      "motif": "bloom",
+      "palette": "ink",
+      "bra": "balconette",
+      "bows": "front"
+    },
+    "cross-blush": {
+      "front": "crossover",
+      "back": "full",
+      "sides": "open-sides",
+      "motif": "wave",
+      "palette": "blush",
+      "bra": "triangle",
+      "bows": "side"
+    },
+    "cross-ink": {
+      "front": "crossover",
+      "back": "full",
+      "sides": "open-sides",
+      "motif": "wave",
+      "palette": "ink",
+      "bra": "triangle",
+      "bows": "side"
+    },
+    "sprig-mesh": {
+      "front": "sheer-sprig",
+      "back": "lace",
+      "sides": "continuous",
+      "motif": "sprigs",
+      "palette": "ink",
+      "bra": "triangle",
+      "bows": "front"
+    },
+    "narrow-back": {
+      "front": "galloon",
+      "back": "narrow",
+      "sides": "continuous",
+      "motif": "bloom",
+      "palette": "ink-rose",
+      "bra": "balconette",
+      "bows": "rear"
+    },
+    "ivory-wave": {
+      "front": "galloon",
+      "back": "full",
+      "sides": "continuous",
+      "motif": "wave",
+      "palette": "ivory",
+      "bra": "balconette",
+      "bows": "front"
+    },
+    "heather-dot": {
+      "front": "printed",
+      "back": "full",
+      "sides": "continuous",
+      "motif": "dots",
+      "palette": "fleck",
+      "bra": "triangle",
+      "bows": "front"
+    },
+    "keyhole-ink": {
+      "front": "point-net",
+      "back": "window",
+      "sides": "continuous",
+      "motif": "bloom",
+      "palette": "ink",
+      "bra": "balconette",
+      "bows": "both"
+    },
+    "meadow-print": {
+      "front": "printed",
+      "back": "full",
+      "sides": "continuous",
+      "motif": "meadow",
+      "palette": "cream-blue",
+      "bra": "triangle",
+      "bows": "front"
+    },
+    "laced-spot": {
+      "front": "laced",
+      "back": "lace",
+      "sides": "open-sides",
+      "motif": "spots",
+      "palette": "leopard",
+      "bra": "triangle",
+      "bows": "front"
+    },
+    "blush-wave": {
+      "front": "galloon",
+      "back": "full",
+      "sides": "continuous",
+      "motif": "wave",
+      "palette": "blush",
+      "bra": "balconette",
+      "bows": "front"
+    },
+    "ivory-window": {
+      "front": "galloon",
+      "back": "cross-window",
+      "sides": "continuous",
+      "motif": "bloom",
+      "palette": "ivory",
+      "bra": "balconette",
+      "bows": "rear"
+    },
+    "plum-tie": {
+      "front": "galloon",
+      "back": "tie",
+      "sides": "continuous",
+      "motif": "bloom",
+      "palette": "plum",
+      "bra": "triangle",
+      "bows": "rear-long"
+    }
+  },
+  "selection_weights": {
+    "绣花网底与散花": 20,
+    "光面前片与透网侧翼": 12,
+    "腰封花边与整幅蕾丝": 26,
+    "细带留空与前中系带": 17,
+    "后片造型与开窗": 21,
+    "素底图案与花边": 4
+  },
+  "batch_weights": {
+    "A": 1,
+    "B": 2
+  },
+  "reference_options": {
+    "photo_catalog": "photo-references.json",
+    "retail_library": "retail-library.json",
+    "design_matrix": "design-matrix.json"
+  }
+}

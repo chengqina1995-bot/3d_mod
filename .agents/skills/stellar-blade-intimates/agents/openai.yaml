@@ -1,0 +1,4 @@
+interface:
+  display_name: "角色内衣设计与生成"
+  short_description: "参照商品裁片生成蕾丝、刺绣网、镂空与系带内衣，交付可编辑样衣与分层贴图"
+  default_prompt: "用 $stellar-blade-intimates 根据我的参考设计游戏角色内衣，生成可编辑的 Blender 样衣和布料贴图。"

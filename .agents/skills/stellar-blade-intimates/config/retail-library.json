@@ -1,0 +1,1045 @@
+{
+  "origin": "上一轮品牌调研，核对日期 2026-12-03（北京时间）。成分和结构以相应商品、配色和部位为准。",
+  "combinations": [
+    {
+      "section": "文胸",
+      "fabric": "弹力棉针织",
+      "cut": "三角杯",
+      "design": "棉里无缝软杯",
+      "area": "杯面与内衬",
+      "application": "让双层棉沿下围收住，杯面顺着胸部曲面保留细针圈，领口只露薄边。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "i_cot"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "弹力棉针织",
+      "cut": "抹胸式",
+      "design": "直领细带棉抹胸",
+      "area": "前后主体",
+      "application": "平直上缘配细肩带，下缘做成独立宽弹力带，底带与棉身用两种纹理。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "harpcotban"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "弹力棉针织",
+      "cut": "T 恤杯",
+      "design": "棉面包薄模杯",
+      "area": "罩杯外层",
+      "application": "沿杯缘和侧翼收口，正面连续。用细微的棉纱变化表现整面曲度。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "harperts"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "弹力棉针织",
+      "cut": "阳台杯",
+      "design": "杯里月牙网托",
+      "area": "罩杯与钢圈通道",
+      "application": "棉面外只见平顺的杯弧，钢圈走向做出窄棉通道，月牙形补强放在内侧。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "b_cot"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "弹力棉针织",
+      "cut": "深 V 杯",
+      "design": "低前中棉包边",
+      "area": "杯面与领口",
+      "application": "两侧 V 边用细棉包条收住，缩短前中连接，支撑由内侧稳定片与下围承担。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "i_cot",
+        "deep_micro"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "莫代尔弹力针织",
+      "cut": "三角杯",
+      "design": "活动杯垫软杯",
+      "area": "杯面与杯垫袋",
+      "application": "杯面采用轻柔的弧形，边缘双层折回。可拆垫单独给轮廓和袋口。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "nwmodal",
+        "i_mod"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "莫代尔弹力针织",
+      "cut": "抹胸式",
+      "design": "可拆带加固抹胸",
+      "area": "杯面与下围",
+      "application": "保留模杯厚度，用莫代尔包下围。背翼内铺网衬，防滑条位于内侧。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "band_mod"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "莫代尔弹力针织",
+      "cut": "T 恤杯",
+      "design": "莫代尔面包平滑杯",
+      "area": "杯面",
+      "application": "用薄模杯定型，细软面布包到杯缘内侧。侧翼可保留很浅的受力折痕。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "i_mod",
+        "harperts"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "莫代尔弹力针织",
+      "cut": "阳台杯",
+      "design": "无垫成型加网衬",
+      "area": "罩杯与内里",
+      "application": "用莫代尔覆盖圆顺的无垫杯，内托网贴在杯侧，表面保留柔和宽高光。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "b_mod"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "莫代尔弹力针织",
+      "cut": "深 V 杯",
+      "design": "重叠 V 形软前片",
+      "area": "杯面",
+      "application": "让一侧杯片压住另一侧，在 V 点缝到底带。只在叠层与受力点留浅褶。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "i_mod",
+        "deep_micro"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "平滑锦纶弹力布",
+      "cut": "三角杯",
+      "design": "薄垫微纤三角",
+      "area": "罩杯与肩带包面",
+      "application": "保持三角轮廓，杯内薄垫负责弧度，侧骨通道只在侧边形成狭窄起伏。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "i_micro"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "平滑锦纶弹力布",
+      "cut": "抹胸式",
+      "design": "宽下围可拆带",
+      "area": "主体与下围",
+      "application": "把背翼画成连续宽带，预留可拆带挂点，前片高光顺外形连续过渡。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "nwbandeau"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "平滑锦纶弹力布",
+      "cut": "T 恤杯",
+      "design": "无拼缝光面模杯",
+      "area": "罩杯外层",
+      "application": "杯面保留顺滑弧度，微法线压低。与后背双层网纱交接的位置再出现接缝。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "b_micro"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "平滑锦纶弹力布",
+      "cut": "阳台杯",
+      "design": "方领下的平滑杯口",
+      "area": "罩杯与侧翼",
+      "application": "杯口向两侧打开，保留肩带外移和杯根弧度，平滑面料沿杯缘翻折。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "harperbal"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "平滑锦纶弹力布",
+      "cut": "深 V 杯",
+      "design": "低前中可调软杯",
+      "area": "主体与弹力下围",
+      "application": "前中开低，肩带和底围分别调节，主布与底带按不同密度处理。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "deep_micro"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "弹力花边蕾丝",
+      "cut": "三角杯",
+      "design": "花边杯口配网里",
+      "area": "罩杯与领口",
+      "application": "沿领口排扇形花边，杯里局部垫网。左右杯的花型以中心线成对定位。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "i_lace"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "弹力花边蕾丝",
+      "cut": "抹胸式",
+      "design": "波浪花边防滑抹胸",
+      "area": "主体与上下缘",
+      "application": "沿上下缘保留完整花边轮廓，防滑条设在里层。远景仍须能读出花边走向。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "csband"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "弹力花边蕾丝",
+      "cut": "T 恤杯",
+      "design": "光面前杯拼蕾丝侧翼",
+      "area": "侧翼",
+      "application": "罩杯前方保留素面，把花型与花边安排在侧翼。转身时能看到材质切换。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "b_micro",
+        "i_lace"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "弹力花边蕾丝",
+      "cut": "阳台杯",
+      "design": "蕾丝罩薄模杯",
+      "area": "罩杯表层",
+      "application": "杯底沿钢圈走弧线，花片铺在薄衬杯上，分开控制花纱和底布的反光。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "b_lace"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "弹力花边蕾丝",
+      "cut": "深 V 杯",
+      "design": "深 V 花边软杯",
+      "area": "罩杯与前中心",
+      "application": "花边沿两条 V 边对合，在前中保留完整主花，缩窄处用较小的花型重复。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "nwdeep"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "弹力细网纱",
+      "cut": "三角杯",
+      "design": "轻褶细网配窄包边",
+      "area": "罩杯",
+      "application": "将细网、窄包边与前中 V 形附件分开。单层与衬里重合处要呈现不同透光。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "i_mesh"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "弹力细网纱",
+      "cut": "抹胸式",
+      "design": "刺绣网面长抹胸",
+      "area": "模杯与腹部外层",
+      "application": "细网托住刺绣纹样，模杯与侧骨承担轮廓。网孔、刺绣、下层衬布分别表现。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "band_lace"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "弹力细网纱",
+      "cut": "T 恤杯",
+      "design": "光面模杯拼双层网背",
+      "area": "后背翼",
+      "application": "罩杯用平滑微纤，双层网放到后背。边缘可见叠层，远看只保留平均透光。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "b_micro"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "弹力细网纱",
+      "cut": "阳台杯",
+      "design": "褶网无垫有托杯",
+      "area": "罩杯与底围",
+      "application": "用钢圈界定杯根，网纱在杯弧上形成轻微纹理，底围网纱单独裁片。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "b_mesh"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "弹力细网纱",
+      "cut": "深 V 杯",
+      "design": "双网低桥杯",
+      "area": "罩杯与侧翼",
+      "application": "V 点附近使用双层网，外侧翼保留单层。只在确有重叠的部位增加密度。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "negative",
+        "deep_micro"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "缎面",
+      "cut": "三角杯",
+      "design": "弹力缎面无托三角",
+      "area": "罩杯与下围",
+      "application": "高光沿裁片丝向连续移动，下围与调节带单独成形。此例为锦纶弹力缎。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "harpersatin"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "缎面",
+      "cut": "抹胸式",
+      "design": "真丝缎有托抹胸",
+      "area": "罩杯表层",
+      "application": "真丝缎包住薄模杯，侧骨和内网稳定横向轮廓，缎面反光随杯片转向。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "band_silk"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "缎面",
+      "cut": "T 恤杯",
+      "design": "薄弹缎光面覆杯",
+      "area": "罩杯表层",
+      "application": "选回弹良好的薄缎贴合模杯，藏起杯面拼缝，左右杯分别确定丝向。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "band_silk",
+        "b_micro"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "缎面",
+      "cut": "阳台杯",
+      "design": "缎面下围和双股肩带",
+      "area": "下围与肩带",
+      "application": "把方向性高光留给下围和编织缎带，罩杯使用有衬的刺绣网纱。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "b_satin2"
+      ]
+    },
+    {
+      "section": "文胸",
+      "fabric": "缎面",
+      "cut": "深 V 杯",
+      "design": "低桥缎杯拼哑光侧翼",
+      "area": "罩杯表层",
+      "application": "用低位前桥配有衬缎面杯，下围与侧翼用哑光弹力布，保持杯面斜向反光。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "i_silkpl",
+        "band_silk"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "弹力棉针织",
+      "cut": "比基尼三角裤",
+      "design": "低腰素面三角",
+      "area": "前后片",
+      "application": "较窄侧片连接前后，腿口用薄弹力滚边。细针圈沿片高方向延伸。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "ipcot"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "弹力棉针织",
+      "cut": "宽侧 Hipster",
+      "design": "宽侧贴胯棉片",
+      "area": "主体与裆衬",
+      "application": "侧片取宽，腰线落在胯部附近，按实物分别处理主体与裆衬的混纺比例。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "oh"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "弹力棉针织",
+      "cut": "高腰款",
+      "design": "高腰平切棉前片",
+      "area": "前腹与腰口",
+      "application": "表现平切边的薄度和前腹较完整的覆盖，裤腰处不额外添加粗罗纹。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "iphi"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "弹力棉针织",
+      "cut": "平角短裤",
+      "design": "包臀棉短腿",
+      "area": "前后片与腿口",
+      "application": "做出短裤筒和内腿转折，在腿围用轻薄折边，裆衬自成一片。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "organicshort"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "弹力棉针织",
+      "cut": "丁字裤",
+      "design": "弹棉窄后片",
+      "area": "前片与后带",
+      "application": "将较宽前片自然收至后带，在最窄处仍保留包边和布料厚度。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "ot"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "莫代尔弹力针织",
+      "cut": "比基尼三角裤",
+      "design": "双层软前片",
+      "area": "前片",
+      "application": "用柔软双层前片配窄弹力腰边，侧片受力处仅留浅褶。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "negboy",
+        "ipcot"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "莫代尔弹力针织",
+      "cut": "宽侧 Hipster",
+      "design": "软宽侧平缝",
+      "area": "侧片与后片",
+      "application": "设计成中腰宽侧，在后片沿用莫代尔实物的平缝结构，胯边收薄。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "ipmodal",
+        "oh"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "莫代尔弹力针织",
+      "cut": "高腰款",
+      "design": "高腰平边后中缝",
+      "area": "前后片与裆衬",
+      "application": "保留高腰包覆与后中平缝，腿口用平切效果，内裆贴合在里层。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "ipmodal"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "莫代尔弹力针织",
+      "cut": "平角短裤",
+      "design": "斜分割莫代尔短腿",
+      "area": "前后片",
+      "application": "让前后斜缝与短裤筒相交，柔和的布面高光跨过裤身，在缝边处转折。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "negboy"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "莫代尔弹力针织",
+      "cut": "丁字裤",
+      "design": "前腰下弯的软丁字",
+      "area": "前片与腰口",
+      "application": "中央腰线下弯，两侧起高。莫代尔混纺前片收向后方窄带。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "n_modth"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "平滑锦纶弹力布",
+      "cut": "比基尼三角裤",
+      "design": "低腰光面三角",
+      "area": "主体",
+      "application": "前片贴合下腹，窄侧片连接后片，保持低腰曲线及细布面。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "harpbikini"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "平滑锦纶弹力布",
+      "cut": "宽侧 Hipster",
+      "design": "低腰无痕宽侧",
+      "area": "主体与裆衬",
+      "application": "腰腿边缘收薄，安排平滑锦纶外层与独立棉裆衬，边缘高光保持微弱。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "uni_1"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "平滑锦纶弹力布",
+      "cut": "高腰款",
+      "design": "高腰全包平切边",
+      "area": "主体与腿口",
+      "application": "前后整片包覆，平切边藏在轮廓内，裆部保留独立棉衬。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "harpernoshow"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "平滑锦纶弹力布",
+      "cut": "平角短裤",
+      "design": "贴身光面短腿",
+      "area": "主体与裤腿",
+      "application": "腿口左右闭合成短筒，臀侧连续展布。用低幅织纹保留运动弹性外观。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "hboy"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "平滑锦纶弹力布",
+      "cut": "丁字裤",
+      "design": "微纤细侧带",
+      "area": "侧带与主体",
+      "application": "窄侧带露出独立厚度，裆接处收平，保留内裆与外层的材质差异。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "ipmicrothong"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "弹力花边蕾丝",
+      "cut": "比基尼三角裤",
+      "design": "低腰弧口花边",
+      "area": "主体与腿口",
+      "application": "沿弧腰排花，腿口保留扇贝边。在弯度较大的位置调整花纹间距。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "iplow"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "弹力花边蕾丝",
+      "cut": "宽侧 Hipster",
+      "design": "宽侧连片蕾丝",
+      "area": "侧片与后片",
+      "application": "按宽侧和少缝结构排花，臀侧花型连续，纯棉裆衬另设。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "iphipla"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "弹力花边蕾丝",
+      "cut": "高腰款",
+      "design": "高腰整片弹蕾丝",
+      "area": "前后片",
+      "application": "纵向留完整花型重复，在高腰与腿口分别安排花边，棉裆衬独立。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "iphila"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "弹力花边蕾丝",
+      "cut": "平角短裤",
+      "design": "双裤脚扇贝花边",
+      "area": "裤脚与侧片",
+      "application": "按左右裤筒分别绕排花边，内腿交汇处加平滑小拼片，避免花型挤作一团。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "iphipla",
+        "organicshort"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "弹力花边蕾丝",
+      "cut": "丁字裤",
+      "design": "花边前片接窄后带",
+      "area": "前片与后缘",
+      "application": "宽前片放主花，波浪边沿轮廓缩窄，后带用较小花型。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "iplacethong"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "弹力细网纱",
+      "cut": "比基尼三角裤",
+      "design": "网纱侧后拼光面前片",
+      "area": "侧后片",
+      "application": "用薄网与微纤前片交接，侧后保留透光，内裆独立。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "iptulle"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "弹力细网纱",
+      "cut": "宽侧 Hipster",
+      "design": "双网宽侧片",
+      "area": "侧片",
+      "application": "用双网加密侧片、较密前片覆盖主体，线迹贴着两层交界走。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "nxbrief",
+        "oh"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "弹力细网纱",
+      "cut": "高腰款",
+      "design": "高腰前腹叠网",
+      "area": "前腹与侧腰",
+      "application": "前腹叠网、两侧单网，让区域密度随叠层变化，腰口另配弹力边。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "nxbrief",
+        "harpernoshow"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "弹力细网纱",
+      "cut": "平角短裤",
+      "design": "网眼外腿拼实布",
+      "area": "左右外腿",
+      "application": "用网眼拼条沿侧腿展开，在内腿和裆部接不透的弹力布。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "nxbrief",
+        "hboy"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "弹力细网纱",
+      "cut": "丁字裤",
+      "design": "高腰细网丁字",
+      "area": "主体与腰线",
+      "application": "保留细网的平均透光，后带在收窄时采用包边，腰线与网孔可分别辨认。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "hlmeshthong"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "缎面",
+      "cut": "比基尼三角裤",
+      "design": "缎面前片拼蕾丝",
+      "area": "前片",
+      "application": "参照真丝拼蕾丝款，选弹力缎面制作独立前片，花边和缎布分别沿裁片排向。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "ipsatin",
+        "band_silk"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "缎面",
+      "cut": "宽侧 Hipster",
+      "design": "缎面前腰拼弹力侧片",
+      "area": "前片与腰头",
+      "application": "让缎面停在胯骨前侧，由宽弹力侧片承接拉伸，侧缝交界处高光换向。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "harpthong",
+        "uni_1"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "缎面",
+      "cut": "高腰款",
+      "design": "复古高腰缎面腹片",
+      "area": "前腹",
+      "application": "将缎面集中在高腰前腹，侧腰与后片用回弹力较高的布，分片交界可读。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "harpthong",
+        "harpernoshow"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "缎面",
+      "cut": "平角短裤",
+      "design": "斜裁缎片拼短裤腿",
+      "area": "前裤腿",
+      "application": "将弹力缎片沿斜丝方向裁作前腿，后片和内腿补弹力布，两侧各留少量松量。",
+      "evidence": "设计延伸",
+      "source_ids": [
+        "harpthong",
+        "negboy"
+      ]
+    },
+    {
+      "section": "内裤",
+      "fabric": "缎面",
+      "cut": "丁字裤",
+      "design": "亮面高腰窄后片",
+      "area": "主体与腰头",
+      "application": "宽腰头与窄后片衔接。通过丝向变化区分腰带的亮纹和前片的弧面高光。",
+      "evidence": "实物对应",
+      "source_ids": [
+        "harpthong"
+      ]
+    }
+  ],
+  "sources": {
+    "i_cot": {
+      "brand": "Intimissimi",
+      "title": "Emma 棉三角杯",
+      "notes": "棉三角杯，无钢圈、无垫，杯内有衬且杯面无拼缝。该页面标注 84% 棉、16% 氨纶。",
+      "url": "https://www.intimissimi.com/us/product/emma_triangle_bra_in_natural_cotton-RSD65E.html"
+    },
+    "i_mod": {
+      "brand": "Intimissimi",
+      "title": "Emma 莫代尔三角杯",
+      "notes": "轻薄弹力莫代尔，无钢圈、无垫，杯里和肩带均包莫代尔。页面标注 77% 莫代尔、23% 氨纶。",
+      "url": "https://www.intimissimi.com/us/product/emma_ultrasoft_modal_triangle_bra-RSD99E.html"
+    },
+    "nwmodal": {
+      "brand": "NEIWAI 内外",
+      "title": "Pure Comfort Soft Modal Triangle Bra 2.0",
+      "notes": "无钢圈，可拆杯垫。主料为 46% 莫代尔、44% 棉、10% 氨纶，杯垫里布标注为纯棉。",
+      "url": "https://neiwai.life/products/pure-comfort-soft-modal-triangle-bra-v2"
+    },
+    "i_micro": {
+      "brand": "Intimissimi",
+      "title": "Tiziana 超细纤维三角杯",
+      "notes": "轻薄超细纤维，无钢圈，带薄垫与侧骨，微纤包覆的肩带可从后部调节。",
+      "url": "https://www.intimissimi.com/us/product/tiziana_triangle_bra_in_ultralight_microfiber-RI49T2.html"
+    },
+    "i_lace": {
+      "brand": "Intimissimi",
+      "title": "Lara 蕾丝三角杯",
+      "notes": "弹力蕾丝与超细纤维下围包边。杯内局部有网衬，部分尺码在杯部与肩带增加网纱加固。",
+      "url": "https://www.intimissimi.com/us/product/lara_lace_triangle_bra-RSD97M.html"
+    },
+    "i_mesh": {
+      "brand": "Intimissimi",
+      "title": "Invisible Touch 三角杯",
+      "notes": "轻薄细褶网纱、无垫成型杯、超细纤维包边，前中有 V 形金属件。",
+      "url": "https://www.intimissimi.com/us/product/invisible_touch_triangle_bra-RSD100.html"
+    },
+    "harpersatin": {
+      "brand": "Harper Wilde",
+      "title": "Stretch Satin Triangle Bralette",
+      "notes": "弹力缎面、无钢圈、深 V 领、下围可调。品牌标示 74% 锦纶、26% 氨纶，较大尺码内加力网。",
+      "url": "https://harperwilde.com/products/stretch-satin-triangle-bralette-sable"
+    },
+    "cosabella": {
+      "brand": "Cosabella",
+      "title": "Never Say Never Sweetie Bralette",
+      "notes": "无钢圈套头款，甜心领、波浪花边、无内衬。蕾丝部分为 93% 锦纶、7% 氨纶。",
+      "url": "https://cosabella.com/products/never-say-never-sweetie-bralette-black-en"
+    },
+    "negative": {
+      "brand": "Negative Underwear",
+      "title": "Sieve Non-Wire Bra",
+      "notes": "无垫无钢圈，使用比利时弹力微网。品牌标示 74% 锦纶、26% 氨纶。",
+      "url": "https://negativeunderwear.com/products/black-sieve-non-wire-bra"
+    },
+    "harpcotban": {
+      "brand": "Harper Wilde",
+      "title": "Cloud Cotton Bandeau Bralette",
+      "notes": "平直领口、可调细肩带与弹力下围，无钢圈与杯垫。主体为 53% 棉、35% 莫代尔、12% 氨纶。",
+      "url": "https://harperwilde.com/products/cloud-cotton-retro-bandeau-bralette-black"
+    },
+    "band_mod": {
+      "brand": "Intimissimi",
+      "title": "Giada 莫代尔抹胸",
+      "notes": "可拆肩带，有托定型杯，下围包莫代尔，内层用网纱加固并设防滑条。",
+      "url": "https://www.intimissimi.com/us/product/giada_ultrasoft_modal_bandeau_bra-RIF99A.html"
+    },
+    "nwbandeau": {
+      "brand": "NEIWAI 内外",
+      "title": "Bandeau Bra",
+      "notes": "宽幅平滑下围，无钢圈。可采用无肩带、普通肩带或交叉肩带三种穿法。65% 锦纶、35% 氨纶。",
+      "url": "https://neiwai.life/products/bandeau-bra"
+    },
+    "csband": {
+      "brand": "Cosabella",
+      "title": "Never Say Never Flirtie Bandeau",
+      "notes": "弹力波浪花边构成无钢圈抹胸，上下缘均有防滑衬条。蕾丝为 93% 锦纶、7% 氨纶。",
+      "url": "https://cosabella.com/products/never-say-never-flirtie-bandeau-bra-black-en"
+    },
+    "band_lace": {
+      "brand": "Intimissimi",
+      "title": "Crafted for Delight Giada Bandeau Bustier",
+      "notes": "刺绣底布为细网纱。定型罩杯、钢圈、侧骨承托，后翼用亮面超细纤维。",
+      "url": "https://www.intimissimi.com/us/product/crafted_for_delight_giada_bandeau_bustier-RIF2628.html"
+    },
+    "band_silk": {
+      "brand": "Intimissimi",
+      "title": "Giada 真丝缎抹胸",
+      "notes": "外层为轻薄弹力真丝缎，内有薄模杯、侧骨与网纱衬下围，可拆肩带。",
+      "url": "https://www.intimissimi.com/us/product/giada_silk_bandeau_bra-RIF92A.html"
+    },
+    "harperts": {
+      "brand": "Harper Wilde",
+      "title": "Cloud Cotton T-Shirt Bra",
+      "notes": "柔性钢圈和轻衬杯，主体为 53% 棉、35% 莫代尔、12% 氨纶，里布为聚酯。",
+      "url": "https://harperwilde.com/products/cloud-cotton-t-shirt-bra-winter-rose"
+    },
+    "b_micro": {
+      "brand": "Intimissimi",
+      "title": "Francesca Ultimate T-Shirt Balconette",
+      "notes": "超细纤维光面、薄模杯与钢圈，背部有双层网纱。品牌同时把这款归为 T 恤杯和阳台杯。",
+      "url": "https://www.intimissimi.com/us/product/francesca_ultimate_t-shirt_balconette_bra-RID49F.html"
+    },
+    "b_cot": {
+      "brand": "Intimissimi",
+      "title": "Amalia 棉阳台杯",
+      "notes": "杯内棉里加月牙形网衬，钢圈通道也包棉。该款采用拉长的杯片。",
+      "url": "https://www.intimissimi.com/us/product/ultralight_cotton_amalia_balconette_bra-RBD11A.html"
+    },
+    "b_mod": {
+      "brand": "Intimissimi",
+      "title": "Daniela 莫代尔阳台杯",
+      "notes": "无垫成型杯，莫代尔杯里加网纱，设钢圈和缎面肩带。",
+      "url": "https://www.intimissimi.com/us/product/daniela_ultrasoft_modal_balconette_bra-RBD99N.html"
+    },
+    "harperbal": {
+      "brand": "Harper Wilde",
+      "title": "Base Balconette Bra",
+      "notes": "横向打开的杯口，适配方领上装。主体为 67% 锦纶、33% 氨纶，杯里为聚酯。",
+      "url": "https://harperwilde.com/products/base-balconette-bra-navy"
+    },
+    "b_lace": {
+      "brand": "Intimissimi",
+      "title": "Francesca 蕾丝阳台杯",
+      "notes": "软弹蕾丝、轻薄成型衬杯和钢圈，肩带有超细纤维包面。",
+      "url": "https://www.intimissimi.com/us/product/francesca_lace_balconette_bra-RID97F.html"
+    },
+    "b_mesh": {
+      "brand": "Intimissimi",
+      "title": "Invisible Touch Balconette",
+      "notes": "轻薄褶网、无垫成型杯、钢圈，网纱下围配超细纤维包边。",
+      "url": "https://www.intimissimi.com/us/product/invisible_touch_balconette_bra-RBD100.html"
+    },
+    "b_satin2": {
+      "brand": "Intimissimi",
+      "title": "Denise Balconette",
+      "notes": "网纱刺绣罩杯搭配缎面下围和双股缎面肩带。缎面的应用部位为下围与肩带。",
+      "url": "https://www.intimissimi.com/us/product/feel_luxurious_denise_balconette_bra-RBD2614.html"
+    },
+    "deep_micro": {
+      "brand": "Harper Wilde",
+      "title": "Bliss Plunge Adjustable Bralette",
+      "notes": "深 V 可调软杯，主体为 77% 锦纶、23% 氨纶，下围另用 87% 锦纶、13% 氨纶。",
+      "url": "https://harperwilde.com/products/bliss-plunge-adjustable-bralette-ruby"
+    },
+    "nwdeep": {
+      "brand": "NEIWAI 内外",
+      "title": "Tempting Deep V Bra",
+      "notes": "意大利弹力蕾丝、无钢圈与无垫深 V 结构。",
+      "url": "https://neiwai.life/products/tempting-deep-v-bra"
+    },
+    "i_silkpl": {
+      "brand": "Intimissimi",
+      "title": "Tiziana Silk and Lace Plunge",
+      "notes": "真丝拼蕾丝，无钢圈，薄模杯与侧骨，前方为双股编织肩带。",
+      "url": "https://www.intimissimi.com/us/product/tiziana_wireless_plunge_triangle_bra_in_silk_and_lace-RIS92T.html"
+    },
+    "uni_1": {
+      "brand": "UNIQLO 优衣库",
+      "title": "AIRism Ultra Seamless Hiphuggers",
+      "notes": "低腰宽侧无痕内裤，裤身为 71% 锦纶、29% 氨纶，裆部为 100% 棉。",
+      "url": "https://www.uniqlo.com/us/en/products/E445392-000/00"
+    },
+    "ipcot": {
+      "brand": "Intimissimi",
+      "title": "Cotton Panties",
+      "notes": "低腰日常棉三角内裤，布面与边缘简洁，商品归入 Bikini Briefs。",
+      "url": "https://www.intimissimi.com/us/product/cotton_panties-SID65A.html"
+    },
+    "oh": {
+      "brand": "Organic Basics",
+      "title": "Flex Hipster",
+      "notes": "棉混氨纶宽侧款。主体为 91% 有机棉、9% 氨纶，裆衬为 95% 有机棉、5% 氨纶。",
+      "url": "https://organicbasics.com/products/womens-organic-cotton-flex-hipster-grey-melange"
+    },
+    "iphi": {
+      "brand": "Intimissimi",
+      "title": "Light Shaping Cotton High Waist Panties",
+      "notes": "高腰、激光裁边、轻塑形，内裆为 100% 棉。",
+      "url": "https://www.intimissimi.com/us/product/light_shaping_cotton_high_waist_panties-SID98A.html"
+    },
+    "organicshort": {
+      "brand": "Organic Basics",
+      "title": "Flex Shorty",
+      "notes": "平角裤短腿包臀。主体为 91% 有机棉、9% 氨纶，裆衬为 95% 有机棉、5% 氨纶。",
+      "url": "https://organicbasics.com/products/womens-organic-cotton-flex-shorty-grey-melange"
+    },
+    "ot": {
+      "brand": "Organic Basics",
+      "title": "Flex Thong",
+      "notes": "棉弹丁字裤，主体为 91% 有机棉、9% 氨纶，裆衬为 95% 有机棉、5% 氨纶。",
+      "url": "https://organicbasics.com/products/womens-organic-cotton-flex-thong-grey-melange"
+    },
+    "ipmodal": {
+      "brand": "Intimissimi",
+      "title": "Ultrasoft Modal High Rise Hipsters",
+      "notes": "高腰宽侧、平切边，后中有平缝，热贴合的内裆为纯棉。",
+      "url": "https://www.intimissimi.com/us/product/ultrasoft_modal_high_rise_hipsters-SCD99V.html"
+    },
+    "negboy": {
+      "brand": "Negative Underwear",
+      "title": "Whipped Boy Short",
+      "notes": "91% 微莫代尔、9% 莱卡氨纶，纯棉裆衬。前后都有斜向分割缝。",
+      "url": "https://negativeunderwear.com/products/black-whipped-boy-short"
+    },
+    "n_modth": {
+      "brand": "Negative Underwear",
+      "title": "Whipped Dipped Thong",
+      "notes": "低腰丁字，主体为 73% 微莫代尔、17% 黏胶、10% 莱卡氨纶，裆衬为纯棉。",
+      "url": "https://negativeunderwear.com/products/holly-whipped-dipped-thong"
+    },
+    "harpbikini": {
+      "brand": "Harper Wilde",
+      "title": "Bliss Low Rise Bikini",
+      "notes": "低腰比基尼款，77% 锦纶、23% 氨纶，配纯棉裆衬。",
+      "url": "https://harperwilde.com/products/bliss-low-rise-bikini-ruby"
+    },
+    "harpernoshow": {
+      "brand": "Harper Wilde",
+      "title": "Invisible No Show Highwaist Brief",
+      "notes": "高腰全包臀、平切边。75% 再生锦纶、25% 氨纶，配纯棉裆衬。",
+      "url": "https://harperwilde.com/products/invisible-no-show-highwaist-brief-plum"
+    },
+    "hboy": {
+      "brand": "Harper Wilde",
+      "title": "Bliss Boyshort",
+      "notes": "短腿平角内裤，该配色标示 77% 锦纶、23% 氨纶。",
+      "url": "https://harperwilde.com/products/bliss-boyshort-pine"
+    },
+    "ipmicrothong": {
+      "brand": "Intimissimi",
+      "title": "Thong with Ultralight Microfiber Straps",
+      "notes": "超细纤维、细侧带和平缝，裆衬为纯棉。",
+      "url": "https://www.intimissimi.com/us/product/thong_with_ultralight_microfiber_straps-SPD49F.html"
+    },
+    "iplow": {
+      "brand": "Intimissimi",
+      "title": "Low Rise Lace Panties",
+      "notes": "低腰花边内裤，腰口呈弧形，裤边保留波浪花型。",
+      "url": "https://www.intimissimi.com/us/product/low_rise_lace_panties-SID97P.html"
+    },
+    "iphipla": {
+      "brand": "Intimissimi",
+      "title": "Lace Hipster",
+      "notes": "中腰宽侧弹力蕾丝，侧边与后片减少接缝，裆衬为纯棉。",
+      "url": "https://www.intimissimi.com/us/product/lace_hipster-SCD97A.html"
+    },
+    "iphila": {
+      "brand": "Intimissimi",
+      "title": "Lace High Waist Hipster",
+      "notes": "弹力蕾丝高腰款，内裆为纯棉。",
+      "url": "https://www.intimissimi.com/us/product/lace_high_waist_hipster-SCD97P.html"
+    },
+    "iplacethong": {
+      "brand": "Intimissimi",
+      "title": "Lace String Thong",
+      "notes": "蕾丝前片与窄后片，前后均可观察波浪花边的缩窄方式。",
+      "url": "https://www.intimissimi.com/us/product/lace_string_thong-SPD97F.html"
+    },
+    "iptulle": {
+      "brand": "Intimissimi",
+      "title": "Invisible Touch Tulle Panties",
+      "notes": "中腰，褶网纱拼平滑超细纤维前片，包边同为超细纤维，裆衬为纯棉。品牌归入 Bikini Briefs。",
+      "url": "https://www.intimissimi.com/us/product/invisible_touch_tulle_panties-SID100.html"
+    },
+    "nxbrief": {
+      "brand": "NEIWAI 内外",
+      "title": "Twin Cross Mesh Mid Waist Brief",
+      "notes": "中腰包臀网纱款，65% 锦纶、35% 氨纶，裆衬为纯棉。",
+      "url": "https://neiwai.life/products/twin-cross-mesh-mid-waist-brief"
+    },
+    "hlmeshthong": {
+      "brand": "Harper Wilde",
+      "title": "ComfortMesh Thong",
+      "notes": "透气弹性网纱高腰丁字，品牌标示 74% 锦纶、26% 氨纶。",
+      "url": "https://harperwilde.com/products/comfortmesh-thong-black"
+    },
+    "ipsatin": {
+      "brand": "Intimissimi",
+      "title": "Lace and Silk Bikini Briefs",
+      "notes": "中腰真丝拼蕾丝比基尼，腿口带波浪花边。美国页明确写出真丝，并展示面料与花边的交界。",
+      "url": "https://www.intimissimi.com/us/product/lace_and_silk_bikini_briefs-SID92B.html"
+    },
+    "harpthong": {
+      "brand": "Harper Wilde",
+      "title": "Stretch Satin Highwaist Thong",
+      "notes": "弹力缎面、高腰丁字与宽腰头。该缎面为 74% 锦纶、26% 氨纶。",
+      "url": "https://harperwilde.com/products/stretch-satin-highwaist-thong-sable"
+    },
+    "nwlight": {
+      "brand": "NEIWAI 内外",
+      "title": "Core Low-Intensity Seamless Sports Bra",
+      "notes": "低强度运动款，主体为 96% 锦纶、4% 氨纶，底带为 91% 锦纶、9% 氨纶。",
+      "url": "https://neiwai.life/products/core-low-intensity-seamless-sports-bra"
+    },
+    "lululemon": {
+      "brand": "lululemon",
+      "title": "Energy Bra Medium Support",
+      "notes": "该 B–D 杯款标注中等冲击活动、可拆胸垫袋和四向弹力，材料表分别列主体、中间层、里布。",
+      "url": "https://shop.lululemon.com/p/energy-bra-32925/dj1t34ty1k"
+    }
+  }
+}
