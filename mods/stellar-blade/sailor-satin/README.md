@@ -1,6 +1,8 @@
-# 《剑星》海军领缎面四件套 v2.1
+# 《剑星》海军领缎面四件套
 
-[下载 Blender 源工程（60.2 MiB）](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/v2.1/SailorSatin-EVE09-v2.1-Source.zip) · [同光前后对照原图](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/v2.1/Highlight-Comparison.jpg) · [整套试穿](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/v2.1/Lookbook.jpg) · [跑跳回放](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/v2.1/Motion.mp4)
+当前源工程为 v2.1。以下链接随工程一起更新。
+
+[下载 Blender 源工程（60.2 MiB）](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/SailorSatin-EVE09-Source.zip) · [同光前后对照原图](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/Highlight-Comparison.jpg) · [整套试穿](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/Lookbook.jpg) · [跑跳回放](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/Motion.mp4)
 
 真人参考里，藏蓝蝴蝶结的结翼和后领大部分呈深蓝，转折处有一层柔光。象牙白裙在宽褶上有亮面，折谷仍可辨认。v2.1 据此收低藏蓝的镜面和纤维反光，白缎只做小幅调整。领边白线、经纱与裙脚两道车线仍能在近景读出。
 
