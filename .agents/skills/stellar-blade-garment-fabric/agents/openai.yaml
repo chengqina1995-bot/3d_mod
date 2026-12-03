@@ -1,4 +1,4 @@
 interface:
-  display_name: "写实服装生成与面料"
-  short_description: "从量体和参考生成可编辑成衣，给已有网格换料，支持 Blender 与剑星 UE4.26"
-  default_prompt: "用 $stellar-blade-garment-fabric 按我的参考生成服装，或沿用现有版型改善面料、缝边和光泽。"
+  display_name: "Mod 服装设计与穿搭"
+  short_description: "从参考图开版、换料和叠穿，到伊芙身形适配、裙摆动作与穿模检查"
+  default_prompt: "用 $stellar-blade-garment-fabric 按我的参考搭配服装，适配目标角色，并检查布料质感和动作中的贴合。"
