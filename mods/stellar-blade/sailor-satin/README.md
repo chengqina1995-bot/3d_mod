@@ -1,6 +1,12 @@
 # 《剑星》海军领缎面四件套
 
-初始 Planet Diving Suit (7th) 的可编辑 Blender 源工程。后续修复沿用本页和同一 ZIP 地址。[下载源工程（70.1 MiB）](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/SailorSatin-EVE09-Source.zip)
+初始 Planet Diving Suit (7th) 的可编辑 Blender 源工程。后续修复沿用本页和同一 ZIP 地址。[下载源工程（89.1 MiB）](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/SailorSatin-EVE09-Source.zip)
+
+## 低光泽缎面
+
+象牙白上衣和裙身靠褶面和缝边区分明暗，藏蓝领片和胸结只在转折处留少量柔光。布面采用 Poly Haven 的 Crepe Satin 扫描重新染色和调光，浅色领条也有独立的反射设置。[社区扫描布、修改前与成品的同光对照](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/Highlight-Comparison.jpg) · [商品实拍、白袜与垂褶试验](https://github.com/chengqina1995-bot/3d_mod/tree/main/references/stellar-blade/sailor-satin-materials)
+
+![本次成品的正背面近景](Highlight-Preview.jpg)
 
 ## 方形后领
 
@@ -25,6 +31,6 @@
 
 解压整个 ZIP，用 Blender 4.3 或兼容版本打开 `SailorSatin-EVE09/SailorSatin.blend`。包内包括四件衣物的 FBX、25 张材质贴图、五份回放缓存，以及后领的单层物理网格。UE4.26 接入时，导入左右肩修形，按 `exchange/CollarPhysics.json` 设置肩部驱动、碰撞体和布料权重。游戏安装包在 Windows 烹饪和游戏内验证后发布。
 
-上次缎面调材的正面和侧背同光对照保留了当时的版型，用于比较藏蓝和象牙白的反光。[缎面高光对照](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/Highlight-Comparison.jpg)
+Windows 接入时，白缎和藏蓝使用 `exchange/UE4_textures/` 中支持 mipmap 的 6 张贴图，布纹的 UV 缩放见 `UE4_materials.json`。[贴图来源与授权](https://polyhaven.com/a/crepe_satin)
 
-源工程 ZIP 的 SHA-256 为 `43bbb18848bb559e3db9893fa9952d4ebb8acab5b5d9f9b1594048e0d674248e`。
+源工程 ZIP 的 SHA-256 为 `e8341811a0f5f3c3d60f04c55fb4cbc7ee8845cde37e9b95510eecbcfea2bc9c`。
