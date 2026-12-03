@@ -1,28 +1,30 @@
 # 《剑星》海军领缎面四件套
 
-当前源工程为 v2.1。以下链接随工程一起更新。
+初始 Planet Diving Suit (7th) 的可编辑 Blender 源工程。后续修复沿用本页和同一 ZIP 地址。[下载源工程（70.1 MiB）](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/SailorSatin-EVE09-Source.zip)
 
-[下载 Blender 源工程（60.2 MiB）](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/SailorSatin-EVE09-Source.zip) · [同光前后对照原图](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/Highlight-Comparison.jpg) · [整套试穿](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/Lookbook.jpg) · [跑跳回放](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/Motion.mp4)
+## 方形后领
 
-真人参考里，藏蓝蝴蝶结的结翼和后领大部分呈深蓝，转折处有一层柔光。象牙白裙在宽褶上有亮面，折谷仍可辨认。v2.1 据此收低藏蓝的镜面和纤维反光，白缎只做小幅调整。领边白线、经纱与裙脚两道车线仍能在近景读出。
+藏蓝后领是盖在白色短上衣上的一块独立翻领。领面与里布在侧边和底边合拢，名义厚度 1.5 毫米，宽约 21.6 厘米的方形下摆可离开背部，白色嵌条随领角转弯。两肩接缝共用顶点，举手时左右领角各自向领口收，让袖山从外侧经过。[后领近景与单件视图](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/Collar-Detail.jpg) · [后领动作回放](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/Collar-Motion.mp4)
 
-![同灯位下的藏蓝后领及胸前细节，左为 v2，右为 v2.1](Highlight-Preview.jpg)
+![藏蓝后领静立、折边、单件和抬臂效果](Collar-Detail.jpg)
 
-## 同一套灯下的实测
+## 动作检查
 
-在 EVE 09 试穿体上固定相机、曝光和随机种子。每对图先按对应材质槽选取同一批内部像素，再读取 Blender 场景线性镜面反射亮度的第 95 百分位。下表记录相对 v2 的变化。数值用于比较这两次渲染，照片只用于判断效果。
+云端在 EVE 09 骨架和试穿体上逐帧检查了后领两面、折边及两肩接缝。对照白色上衣、左右袖子、躯干和左右手臂，以下动作里测得的三角面相交数均为 0，领布自相交也是 0。
 
-| 云端摄影棚灯位 | 藏蓝缎高光 | 象牙白缎高光 |
-| --- | ---: | ---: |
-| 正面柔光 | 降低 23.7% | 降低 13.3% |
-| 侧背光 | 降低 32.1% | 降低 12.9% |
+| 动作 | 逐帧检查 |
+| --- | ---: |
+| 原版步行及编制的跑步、急停、起跳、落地 | 148 帧 |
+| 双臂上举、单侧伸手、交叉前伸、左右转体与前屈 | 138 帧 |
+| 原版坐姿抱臂 | 241 帧 |
+| 原版待机 | 241 帧 |
 
-白缎的整体亮度第 95 百分位在两个灯位下的变化都小于 0.4%。织纹、缝线法线和白袜的透肤贴图沿用 v2。两种缎料各自更新了一张粗糙度图，材质槽的镜面反射参数写在 `exchange/UE4_materials.json`。对白缎和藏蓝缎，标准 UE4 非金属父材质的 `Specular` 起点分别为 0.310、0.255。
+步行跑跳和肩部压力动作之间另查了 284 个半帧。逐帧数据、布料权重和 FBX 回读报告均在 ZIP 内。全身视图保留了象牙白短上衣、圆裙与珍珠白吊带过膝袜。裙内是梅紫色蕾丝内裤。[整套试穿](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/Lookbook.jpg) · [全身跑跳回放](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/Motion.mp4)
 
-## 本地打开
+## 打开工程与 Windows 接续
 
-解压整个 ZIP，在 Blender 4.3 或兼容版本打开 `SailorSatin-EVE09/SailorSatin.blend`。源工程包括四件衣物的 FBX、25 张材质图、五份布料缓存、厘米权重表和动作回放，目标为初始 Planet Diving Suit (7th)。
+解压整个 ZIP，用 Blender 4.3 或兼容版本打开 `SailorSatin-EVE09/SailorSatin.blend`。包内包括四件衣物的 FBX、25 张材质贴图、五份回放缓存，以及后领的单层物理网格。UE4.26 接入时，导入左右肩修形，按 `exchange/CollarPhysics.json` 设置肩部驱动、碰撞体和布料权重。游戏安装包在 Windows 烹饪和游戏内验证后发布。
 
-已复查云端 148 帧步行、跑步、起跳和落地，裙片对身体、内层衣物及吊袜三组三角面相交均为 0 对。已核对与 v2 的骨架姿势、蒙皮、两套布料 UV、五份缓存及 FBX 导出。Windows UE4.26 烹饪与游戏实测排在安装包发布前。
+上次缎面调材的正面和侧背同光对照保留了当时的版型，用于比较藏蓝和象牙白的反光。[缎面高光对照](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/sailor-satin/Highlight-Comparison.jpg)
 
-源工程 ZIP 的 SHA-256 为 `c3b1992fca73e93b5a0f0b93e024200e4fd421fa7690c849a96b4a726f3f1877`。
+源工程 ZIP 的 SHA-256 为 `43bbb18848bb559e3db9893fa9952d4ebb8acab5b5d9f9b1594048e0d674248e`。
