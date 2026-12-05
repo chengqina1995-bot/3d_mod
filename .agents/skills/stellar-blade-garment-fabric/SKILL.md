@@ -12,6 +12,7 @@ description: 为 Blender 与《剑星》UE4.26/CNS 设计和搭配 Mod 服装。
 | 做整套衣服，只有参考图或量体 | `make_garment.py --mode from-template` 生成可编辑 Blender 网格、裁片 UV、分区材质、PNG 和清单；可选参考图记录、灯光预览、角色绑定、FBX |
 | 给指定身形穿衣、改现成裁片、处理多层衣物 | 先标出身体支撑点、各层相遇的位置和动作所需的松量。按[角色试穿与动态适配](references/角色试穿与动态适配.md)定版，再按[目标骨架与权重转移](references/游戏交接.md)绑定 |
 | 静止能穿，抬臂、持剑或走跑就露肤、裙边外翘 | 用同一动作分别检查衣片与腿、内搭、手套的接触。可用 [Blender 动作检查脚本](scripts/inspect_outfit_motion.py)复测。改动顺序和实测对照见 [qunzi_01 百褶裙试穿案例](references/qunzi_01-百褶裙试穿.md) |
+| 短袖肩头有突起或锯齿、跑动时腰线露出、短裙调平后失去波浪 | 按异常像素定位衣层，检查袖山与外领的搭接、腰头接缝的骨权和形态键，分开测裙摆的倾斜和褶浪。见 [jk_01 海军领短袖与圆裙试穿](references/jk_01-海军领短袖与圆裙.md) |
 | 已有 .blend，改善色块、布纹或高光 | `make_garment.py --mode refabric --input …` 按已有 UV0 和裁片区域换料，制作前后对比网格、骨权、UV、材质槽数量及面分配 |
 | 只做一块布 | `fabric_library.py` 可调八款组织；`make_fabric.py` 保留原四款斜纹和双线裙边 |
 | 薄透丝袜或破损连裤袜 | 服装技能处理厚实针织袜、袜口和袜形。换纱色、破洞、透肤覆盖请调用同级 `$stellar-blade-hosiery`，按目标身体核对 UV |
