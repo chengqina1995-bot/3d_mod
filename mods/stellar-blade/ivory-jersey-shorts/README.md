@@ -1,16 +1,14 @@
 # EVE 米白棉针织长袖与炭黑高腰短裤
 
-适配《剑星》PC 版 EVE 初始套装 CH_P_EVE_09。当前下载为 V3 云端质检通过的可编辑源工程。Windows UE 4.26 烹饪、游戏内材质和动作仍待实测。
+V3.1 适配《剑星》PC 初始套装 `CH_P_EVE_09`。本次修整上衣下摆、肩袖、动态胸桥和棉针织褶皱。云端已完成 FBX 与动作质检，下一步由本机 Windows Codex 在 UE 4.26 工程中编译和实测。
 
 | 下载 | 内容 |
 | --- | --- |
-| [可编辑源工程 ZIP](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/ivory-jersey-shorts/EVE09-IvoryJersey-Source.zip) | Blender 高低模、原始骨架、UE 骨骼网格 FBX、10 张 PBR 贴图、原始 LOD0 遮挡索引、Cloth 材质导入脚本与布料压缩样片 |
-| [完整质检 ZIP](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/ivory-jersey-shorts/EVE09-IvoryJersey-V3-QC.zip) | 49 张原始 PNG、动作视频、逐帧 JSON、完整制作流程、实际执行脚本与返工日志摘录 |
+| [Windows 编译源包 · 76.45 MB](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/ivory-jersey-shorts/EVE09-IvoryJersey-Source.zip) | 可编辑 Blender 高低模、原装 201 骨、FBX、十张 PBR 贴图、遮挡面清单、导入器及 `UE426/Windows编译交接.md` |
+| [V3.1 完整质检包 · 18.60 MB](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/ivory-jersey-shorts/EVE09-IvoryJersey-V3.1-QC.zip) | 53 张原尺寸 PNG、160 帧动作视频、逐帧数据、完整制作流程、实际脚本、日志摘要及 SHA-256 清单 |
 
-包内根目录的 `V3-完整制作流程.md` 按实际顺序记录了裁片、布料解算、扫描材质、烘焙、修权、FBX 回读与 160 个姿势的检查方法。脚本和参数随质检包保存在 `Workflow/`。[在线阅读完整制作流程](Workflow.md)
+**先看成衣。** 正背面和腰口为棚灯下的最终材质，针织特写拍摄 35 mm 宽度量级的实际布面。[正面](C-studio-front.png) · [背面](C-studio-back.png) · [腰口](C-studio-waist.png) · [针织线圈](C-knit-macro.png) · [短裤袋口](C-twill-macro.png)
 
-想先看外观，可以打开三点棚光下的正面和背面，或在原尺寸下看棉纱与袋口针脚。[正面](C-studio-front.png) · [背面](C-studio-back.png) · [长袖针织微距](C-knit-macro.png) · [炭黑短裤袋口微距](C-twill-macro.png)
+**看动作修复。** 上衣下摆与裤腰同高度的径向间距为 1.81–1.86 mm。步行、待机和坐姿的胸桥局部最深内凹从最高 4.48 mm 降至 0.34 mm 以内。160 个样本腰头相交和同侧露肤均为零。另有 3 个步行与 6 个坐姿样本出现手与服装的跨肢体接触，质检包给出了帧号与近景。[动作视频](D-motion.mp4) · [步行胸桥材质近景](D-chest-walk-fabric.png) · [抬臂后肩原图](D-contact-rear-collar-reach-plain.png)
 
-低模上衣 19,456 三角面、短裤 19,296 三角面。原版 201 根骨骼名称、层级和绑定姿势均回读通过。测试覆盖步行、抱臂、待机、跑跳和抬臂扭转。全部 160 个采样中，腰头互穿与同侧皮肤穿出均为零。步行三帧、抱臂七帧另有跨肢体接触无法逐点匹配原版碰撞位置，质检包附未标注原图、投影标注和具体帧号。[动作回放](D-motion.mp4) · [数值与制作记录](Review.md)
-
-同一目录更新两件衣物的源工程和预览。解压后保持 Source、Maps、UE426 的相对位置。工程按实测扫描纹理制作。[Cotton Jersey](https://polyhaven.com/a/cotton_jersey) · [Denim Fabric](https://polyhaven.com/a/denim_fabric)
+源包解压后保持 `Source`、`Maps`、`UE426` 的相对位置。Windows 实际使用的 Skeleton 路径、游戏版本和目标槽位以本机工程为准。[质检记录](Review.md) · [完整操作流程](Workflow.md)
