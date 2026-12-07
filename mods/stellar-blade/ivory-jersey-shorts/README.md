@@ -5,7 +5,9 @@
 | 下载 | 内容 |
 | --- | --- |
 | [可编辑源工程 ZIP](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/ivory-jersey-shorts/EVE09-IvoryJersey-Source.zip) | Blender 高低模、原始骨架、UE 骨骼网格 FBX、10 张 PBR 贴图、原始 LOD0 遮挡索引、Cloth 材质导入脚本与布料压缩样片 |
-| [完整质检 ZIP](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/ivory-jersey-shorts/EVE09-IvoryJersey-V3-QC.zip) | A–D 四组证据、原尺寸 PNG、局部接触标注、逐帧 JSON、动作视频及制作记录 |
+| [完整质检 ZIP](https://raw.githubusercontent.com/chengqina1995-bot/3d_mod/main/mods/stellar-blade/ivory-jersey-shorts/EVE09-IvoryJersey-V3-QC.zip) | 49 张原始 PNG、动作视频、逐帧 JSON、完整制作流程、实际执行脚本与返工日志摘录 |
+
+包内根目录的 `V3-完整制作流程.md` 按实际顺序记录了裁片、布料解算、扫描材质、烘焙、修权、FBX 回读与 160 个姿势的检查方法。脚本和参数随质检包保存在 `Workflow/`。[在线阅读完整制作流程](Workflow.md)
 
 想先看外观，可以打开三点棚光下的正面和背面，或在原尺寸下看棉纱与袋口针脚。[正面](C-studio-front.png) · [背面](C-studio-back.png) · [长袖针织微距](C-knit-macro.png) · [炭黑短裤袋口微距](C-twill-macro.png)
 
