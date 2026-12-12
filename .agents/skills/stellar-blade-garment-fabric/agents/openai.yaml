@@ -1,4 +1,4 @@
 interface:
   display_name: "Mod 服装设计与穿搭"
-  short_description: "从参考图开版、换料和叠穿，到伊芙身形适配、裙摆动作与穿模检查"
+  short_description: "从参考图开版、换料和叠穿，按实际动作检查合身、裙摆粘腿与穿模"
   default_prompt: "用 $stellar-blade-garment-fabric 按我的参考搭配服装，适配目标角色，并检查布料质感和动作中的贴合。"
